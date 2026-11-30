@@ -2,12 +2,12 @@
 * { box-sizing: border-box; }
 html, body { height: 100%; }
 body {
-  margin: 0; padding: clamp(10px, 2.2vh, 24px); display: grid; place-items: center;
+  margin: 0; padding: clamp(10px, 2.2vh, 24px); display: grid; grid-template-rows: minmax(0, 1fr); place-items: center;
   background: radial-gradient(ellipse at 50% 8%, #28374c, transparent 70%),
     radial-gradient(ellipse at 15% 95%, #1d243d, transparent 62%), #101620;
 }
 main {
-  width: min(100%, 1180px); max-height: 100%; display: grid; grid-template-rows: auto 1fr auto;
+  width: min(100%, 1180px); max-height: 100%; display: grid; grid-template-rows: auto minmax(0, 1fr) auto;
   gap: clamp(14px, 2.6vh, 26px); padding: clamp(18px, 3.4vh, 34px) clamp(18px, 3vw, 38px);
   border: 1px solid #526078; border-radius: 22px; background: #111a27ed; box-shadow: 0 18px 60px #060a1270;
 }
@@ -30,13 +30,17 @@ h1 { font-size: clamp(1.7rem, 4.6vh, 2.7rem); letter-spacing: -.045em; line-heig
 a:focus-visible { outline: 2px solid #ffc966; outline-offset: 4px; }
 .release { font-size: .82rem; color: #c8d2e1; }
 .release a { color: #e4ce95; text-underline-offset: .2em; }
-.content { display: grid; grid-template-columns: 1fr 1fr 1.35fr; gap: clamp(16px, 2.4vw, 30px); min-height: 0; }
+.content { display: grid; grid-template-columns: 1fr 1fr 1.35fr; grid-template-rows: minmax(0, 1fr); gap: clamp(16px, 2.4vw, 30px); min-height: 0; }
 section { min-height: 0; padding-top: clamp(10px, 1.8vh, 16px); border-top: 1px solid #2c3a50; }
 h2 { font-size: .95rem; letter-spacing: .02em; margin: 0 0 8px; color: #e8c984; }
 ul { margin: 0; padding-left: 1.1em; }
 ul, section p { color: #c8d2e1; font-size: clamp(.8rem, 1.75vh, .92rem); line-height: 1.45; }
 li + li { margin-top: 3px; }
 section p, .notes ul { margin: 0 0 7px; }
+/* Long release notes scroll inside their own column: the page stays on one screen. */
+section:has(> .notes) { display: flex; flex-direction: column; }
+.notes { min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #526078 transparent; padding-right: 6px; }
+.notes ul { padding-left: 1.4em; }
 .legal { margin: 0; font-size: .75rem; line-height: 1.45; color: #a3b0c5; text-align: center; }
 .legal a { color: #e4ce95; text-underline-offset: .2em; }
 @media (max-width: 900px) {
@@ -45,5 +49,6 @@ section p, .notes ul { margin: 0 0 7px; }
   header { grid-template-columns: auto 1fr; }
   .actions { grid-column: 1 / -1; justify-items: start; }
   .buttons { justify-content: flex-start; }
-  .content { grid-template-columns: 1fr; }
+  .content { grid-template-columns: 1fr; grid-template-rows: none; }
+  .notes { overflow: visible; }
 }
