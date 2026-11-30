@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Riftbound Companion, monogramme doré sur cartes violettes">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Rune Companion, monogramme doré sur cartes violettes">
  <defs>
   <linearGradient id="outer" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3f245e"/><stop offset=".55" stop-color="#18132e"/><stop offset="1" stop-color="#0b1424"/></linearGradient>
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3bd"/><stop offset=".3" stop-color="#ffc96a"/><stop offset=".8" stop-color="#dc8b39"/><stop offset="1" stop-color="#ffe6a3"/></linearGradient>

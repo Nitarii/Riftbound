@@ -1,4 +1,126 @@
-Riftbound Companion — Third-party notices / Licences de tiers
+RUNE COMPANION — LICENCE D’UTILISATION
+
+Copyright © 2026 Nitarii. Tous droits réservés.
+
+En installant ou en utilisant une version de Rune Companion accompagnée de ce texte, vous acceptez cette licence. Si vous la refusez, n’installez pas l’application.
+
+1. Ce qui est couvert
+Cette licence porte sur les éléments originaux de Rune Companion dont Nitarii détient les droits (le « Logiciel »). Elle ne porte pas sur les éléments des articles 4 et 5.
+
+2. Ce que vous pouvez faire
+Vous pouvez installer et utiliser gratuitement le Logiciel, sur vos appareils, pour un usage personnel et non commercial. Vous pouvez partager le lien de la page officielle de téléchargement.
+
+3. Ce que vous ne pouvez pas faire sans accord écrit de Nitarii
+- vendre, louer ou exploiter commercialement le Logiciel ;
+- redistribuer le Logiciel, ou proposer son téléchargement ailleurs que sur la page officielle ;
+- modifier le Logiciel, ou en réutiliser le code ou la conception dans un autre produit ;
+- décompiler, désassembler ou tenter d’extraire le code source du Logiciel ;
+- retirer les mentions de droits, ou présenter le Logiciel comme le vôtre.
+Ces limites ne retirent aucun droit que la loi applicable vous accorde et auquel il n’est pas possible de renoncer, notamment pour l’interopérabilité ou la copie de sauvegarde.
+
+4. Riot Games
+Les jeux de Riot Games, leurs marques, cartes, textes, illustrations et règles appartiennent à Riot Games, Inc. ou à leurs titulaires. Nitarii ne revendique aucun droit sur ces éléments et cette licence n’en accorde aucun. Rien dans cette licence ne limite les droits de Riot Games. Rune Companion est un projet de fan non officiel et à but non lucratif, sans affiliation avec Riot Games, qui ne l’approuve pas et ne le parraine pas.
+
+5. Composants de tiers
+Les composants de tiers restent soumis à leurs propres licences. En cas de contradiction, celles-ci l’emportent pour ces composants. Leurs mentions figurent dans THIRD-PARTY-NOTICES.txt et dans le gestionnaire, rubrique « Licences et crédits ».
+
+6. Absence de garantie
+Le Logiciel est fourni gratuitement, en l’état. Dans les limites permises par la loi applicable, Nitarii ne garantit ni son fonctionnement sans erreur, ni l’exactitude des règles et des réponses de l’IA, et n’est pas responsable des dommages liés à son utilisation. Conservez une copie de vos données importantes.
+
+7. Fin de la licence
+Cette licence prend fin si vous ne la respectez pas. Vous devez alors désinstaller le Logiciel.
+
+8. Dispositions générales
+Si une clause n’est pas applicable, les autres le restent. La version française fait foi en cas de différence avec une traduction, sauf si la loi applicable en dispose autrement.
+
+================================================================================
+
+RUNE COMPANION — LICENCE AGREEMENT
+
+Copyright © 2026 Nitarii. All rights reserved.
+
+By installing or using a version of Rune Companion that includes this text, you accept this licence. If you do not accept it, do not install the app.
+
+1. What is covered
+This licence covers the original parts of Rune Companion whose rights are held by Nitarii (the "Software"). It does not cover the items in sections 4 and 5.
+
+2. What you may do
+You may install and use the Software free of charge, on your own devices, for personal and non-commercial purposes. You may share the link to the official download page.
+
+3. What you may not do without written permission from Nitarii
+- sell, rent or commercially exploit the Software;
+- redistribute the Software, or offer it for download anywhere other than the official page;
+- modify the Software, or reuse its code or design in another product;
+- decompile, disassemble or attempt to extract the source code of the Software;
+- remove rights notices, or present the Software as your own.
+These limits do not remove any right granted to you by applicable law that cannot be waived, in particular for interoperability or backup copies.
+
+4. Riot Games
+The games of Riot Games and their trademarks, cards, texts, artwork and rules belong to Riot Games, Inc. or their respective owners. Nitarii claims no right over these items and this licence grants none. Nothing in this licence limits the rights of Riot Games. Rune Companion is an unofficial, non-profit fan project, not affiliated with, endorsed or sponsored by Riot Games.
+
+5. Third-party components
+Third-party components remain subject to their own licences, which prevail for those components in case of conflict. Their notices are in THIRD-PARTY-NOTICES.txt and in the manager, under "Licences and credits".
+
+6. No warranty
+The Software is provided free of charge, as is. To the extent permitted by applicable law, Nitarii does not warrant that it is error-free, nor that its rules or AI replies are accurate, and is not liable for damage related to its use. Keep a copy of your important data.
+
+7. End of the licence
+This licence ends if you do not comply with it. You must then uninstall the Software.
+
+8. General terms
+If a clause cannot be enforced, the others remain. The French version prevails over a translation in case of difference, unless applicable law provides otherwise.
+
+================================================================================
+
+Rune Companion — Third-party notices / Licences de tiers
+
+OPTIONAL MODULES / MODULES FACULTATIFS
+
+These modules are not part of the installer. The manager downloads them from their original publishers when the player asks for them, and the app runs the engines as separate programs. Licences as declared by the publishers, checked on 30 November 2026.
+Ces modules ne font pas partie de l’installateur. Le gestionnaire les télécharge chez leurs éditeurs d’origine à la demande du joueur, et l’application lance les moteurs comme des programmes séparés. Licences déclarées par les éditeurs, vérifiées le 30 novembre 2026.
+
+Chat / Conversation
+- llama.cpp b12277 — MIT. Copyright (c) 2023-2026 The ggml authors.
+  https://github.com/ggml-org/llama.cpp
+  The archive includes the LLVM OpenMP runtime, with its LICENSE-LLVM-OpenMP file.
+- Qwen3 4B Instruct 2507, by the Qwen Team — Apache-2.0. GGUF conversion by Open4bits.
+  https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
+  https://huggingface.co/Open4bits/Qwen3-4B-Instruct-2507-GGUF
+- Qwen3.5 9B, by the Qwen Team — Apache-2.0. GGUF conversion by Unsloth.
+  https://huggingface.co/Qwen/Qwen3.5-9B
+  https://huggingface.co/unsloth/Qwen3.5-9B-GGUF
+
+Microphone
+- whisper.cpp b5454 — MIT. Copyright (c) 2023-2026 The ggml authors.
+  https://github.com/ggml-org/whisper.cpp
+- Whisper Small, by OpenAI, code and model weights — MIT. Conversion by ggerganov.
+  https://github.com/openai/whisper
+  https://huggingface.co/ggerganov/whisper.cpp
+
+French voice / Voix française
+- Piper 2023.11.14-2 — MIT. Copyright (c) 2022 Michael Hansen.
+  https://github.com/rhasspy/piper
+  The archive also contains other programs under their own licences, in particular:
+  - eSpeak NG — GNU GPL version 3 or later. Source: https://github.com/espeak-ng/espeak-ng
+  - piper-phonemize — MIT. https://github.com/rhasspy/piper-phonemize
+  - libtashkeel — MIT. Copyright (c) Musharraf Omer. https://github.com/mush42/libtashkeel
+  - ONNX Runtime, by Microsoft. https://github.com/microsoft/onnxruntime
+- Voice fr_FR-siwis-medium, from rhasspy/piper-voices (repository declared MIT).
+  https://huggingface.co/rhasspy/piper-voices
+  Trained on The SIWIS French Speech Synthesis Database — Creative Commons Attribution 4.0 (CC BY 4.0).
+  Yamagishi, Junichi; Honnet, Pierre-Edouard; Garner, Philip; Lazaridis, Alexandros. (2017). The SIWIS
+  French Speech Synthesis Database, 2016 [dataset]. University of Edinburgh. School of Informatics.
+  The Centre for Speech Technology Research. https://doi.org/10.7488/ds/1705
+  Changes: the recordings were used to train a speech synthesis voice.
+  Fine-tuned from a voice trained on Hi-Fi Multi-Speaker English TTS Dataset — CC BY 4.0.
+  Bakhturina, Lavrukhin, Ginsburg, Zhang (2021), arXiv:2104.01497. https://www.openslr.org/109/
+  Licence: https://creativecommons.org/licenses/by/4.0/
+
+Card catalogue / Catalogue de cartes
+- Card names, texts and artwork: Riot Games, Inc. Riot Games does not endorse or sponsor this project.
+  Catalogue snapshot: https://huggingface.co/datasets/Wysme/riftbound-cards (declared "riot-legal-jibber-jabber").
+
+================================================================================
 
 Windows x64 Rust dependency inventory, including build-time dependencies:
 base64@0.23.1 — MIT OR Apache-2.0

@@ -37,7 +37,8 @@ ul { margin: 0; padding-left: 1.1em; }
 ul, section p { color: #c8d2e1; font-size: clamp(.8rem, 1.75vh, .92rem); line-height: 1.45; }
 li + li { margin-top: 3px; }
 section p, .notes ul { margin: 0 0 7px; }
-.legal { margin: 0; font-size: .75rem; color: #8d9ab0; text-align: center; }
+.legal { margin: 0; font-size: .75rem; line-height: 1.45; color: #a3b0c5; text-align: center; }
+.legal a { color: #e4ce95; text-underline-offset: .2em; }
 @media (max-width: 900px) {
   body { display: block; height: auto; }
   main { max-height: none; }

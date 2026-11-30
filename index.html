@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101620">
-  <meta name="description" content="Riftbound Companion, l’application Windows pour jouer avec vos cartes physiques.">
-  <title>Riftbound Companion</title>
+  <meta name="description" content="Rune Companion, l’application Windows pour jouer avec vos cartes physiques.">
+  <title>Rune Companion</title>
   <link rel="icon" href="companion-icon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="en" href="en.html">
   <link rel="stylesheet" href="style.css">
   <script>
     // Visitors whose browser is not in French get the English page, unless they chose a language.
     try {
-      if (!localStorage.getItem("riftbound-lang") && !(navigator.languages || [navigator.language]).some(l => /^fr\b/i.test(l)))
+      if (!localStorage.getItem("rune-lang") && !(navigator.languages || [navigator.language]).some(l => /^fr\b/i.test(l)))
         location.replace("en.html");
     } catch {}
   </script>
@@ -22,15 +22,15 @@
     <header>
       <img src="companion-icon.svg" alt="" width="72" height="72">
       <div>
-        <h1>Riftbound Companion</h1>
+        <h1>Rune Companion</h1>
         <p class="tagline">Jouez avec vos cartes physiques face à un adversaire local. Annoncez vos actions par écrit ou au micro.</p>
       </div>
       <div class="actions">
         <div class="buttons">
-          <a class="download" href="https://github.com/Nitarii/Riftbound/releases/download/desktop-v0.44.36/RiftboundCompanion-0.44.36-x64-Setup.exe">Télécharger pour Windows</a>
+          <a class="download" href="https://github.com/Nitarii/RuneCompanion/releases/download/desktop-v0.44.37/RuneCompanion-0.44.37-x64-Setup.exe">Télécharger pour Windows</a>
           <a class="kofi" href="https://ko-fi.com/M8G4297Y9M" rel="noreferrer"><img src="kofi-cup.png" alt="">Me soutenir sur Ko-fi</a>
         </div>
-        <span class="release">0.44.36 · 54,7 Mo · <a href="https://github.com/Nitarii/Riftbound/releases">Versions GitHub</a> · <a href="en.html" lang="en" hreflang="en" onclick="try{localStorage.setItem('riftbound-lang','en')}catch{}">English</a></span>
+        <span class="release">0.44.37 · 54,7 Mo · <a href="https://github.com/Nitarii/RuneCompanion/releases">Versions GitHub</a> · <a href="en.html" lang="en" hreflang="en" onclick="try{localStorage.setItem('rune-lang','en')}catch{}">English</a></span>
       </div>
     </header>
     <div class="content">
@@ -50,9 +50,9 @@
         <p>L’installateur n’a pas de certificat de signature payant. Si Windows SmartScreen s’affiche, choisissez <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>.</p>
         <p>Les modèles de voix et d’IA se téléchargent depuis le gestionnaire, seulement si vous le demandez.</p>
       </section>
-      <section><h2>Nouveautés de la version 0.44.36</h2><div class="notes"><p>Correctifs du micro, de la voix et de la conversation.</p><ul><li>Micro : la reconnaissance vocale fonctionne à nouveau. Depuis la 0.44.35, Whisper s&#39;arrêtait à chaque annonce à cause de l&#39;accent du dossier « Données ».</li><li>Voix : la voix française Piper a été corrigée de la même façon.</li><li>Conversation : l&#39;IA ne prétend plus que c&#39;est son tour quand c&#39;est le tien.</li><li>Les notes de mise à jour s&#39;affichent dans la langue de l&#39;application, avec leurs retours à la ligne.</li></ul></div></section>
+      <section><h2>Nouveautés de la version 0.44.37</h2><div class="notes"><p>L&#39;application s&#39;appelle désormais Rune Companion.</p><ul><li>Nouveau nom : les parties, les réglages et les modules installés sont conservés.</li><li>Projet de fan à but non lucratif : c&#39;est maintenant précisé partout. Ko-fi soutient mon travail en général, ce n&#39;est pas un paiement pour ce projet.</li><li>Une licence d&#39;utilisation accompagne l&#39;application : elle est gratuite pour un usage personnel et non commercial.</li><li>À propos : crédits complets des modules facultatifs (Qwen, Whisper, Piper et la voix SIWIS).</li><li>La fenêtre du plateau est plus légère. Les calculs de règles sont faits par le moteur local, sans changement de jeu.</li></ul></div></section>
     </div>
-    <p class="legal">Projet de fan gratuit et non officiel, sans affiliation avec Riot Games ni approbation de sa part.</p>
+    <p class="legal">Projet de fan gratuit, non officiel et à but non lucratif, sans affiliation avec Riot Games, qui ne l’approuve pas et ne le parraine pas. Le jeu et ses cartes appartiennent à Riot Games ou à leurs titulaires.<br>Ko-fi soutient mon travail en général. Ce n’est pas un paiement pour ce projet, qui reste gratuit.<br>© 2026 Nitarii · <a href="LICENCE.txt">Licence d’utilisation</a> · <a href="THIRD-PARTY-NOTICES.txt">Composants tiers</a></p>
   </main>
 </body>
 </html>
