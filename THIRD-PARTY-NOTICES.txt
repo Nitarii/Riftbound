@@ -116,6 +116,13 @@ French voice / Voix française
   Bakhturina, Lavrukhin, Ginsburg, Zhang (2021), arXiv:2104.01497. https://www.openslr.org/109/
   Licence: https://creativecommons.org/licenses/by/4.0/
 
+English voice / Voix anglaise
+- Same Piper engine as the French voice / Même moteur Piper que la voix française.
+- Voice en_GB-cori-high, from rhasspy/piper-voices (repository declared MIT).
+  https://huggingface.co/rhasspy/piper-voices
+  Trained by Bryce Beattie on LibriVox recordings (read by Cori Samuel) — public domain, as declared by the voice card.
+  https://librivox.org — https://brycebeattie.com/files/tts/
+
 Card catalogue / Catalogue de cartes
 - Card names, texts and artwork: Riot Games, Inc. Riot Games does not endorse or sponsor this project.
   Catalogue snapshot: https://huggingface.co/datasets/Wysme/riftbound-cards (declared "riot-legal-jibber-jabber").
